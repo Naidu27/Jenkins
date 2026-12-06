@@ -16,7 +16,7 @@ pipeline {
 
     stage('Successs') {
       steps {
-                sh 'echo "My First Jenkins Pipeline Completed!"'
+                sh 'echo "My First Jenkins Pipeline Completeded!"'
       }
     } 
   }
