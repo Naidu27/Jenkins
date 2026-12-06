@@ -8,5 +8,16 @@ pipeline {
         sh 'node --version'
       }
     }
+    stage('Docker Check') {
+      steps {
+                sh 'echo "Jenkins Docker Agent Working"'
+      }
+    }
+
+    stage('Success') {
+      steps {
+                sh 'echo "My First Jenkins Pipeline Completed!"'
+      }
+    } 
   }
 }
